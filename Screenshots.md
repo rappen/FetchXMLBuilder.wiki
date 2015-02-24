@@ -1,2 +1,5 @@
 ### Main window
-![FXB main window](images/shot1.png)
+![FXB main window](images/main1.png)
+
+### Options
+![FXB options](images/options1.png)
