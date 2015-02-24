@@ -4,7 +4,6 @@ _**A tool to create and run advanced FetchXML queries**_
 
 *Written by Jonas Rapp at Cinteros AB, Stockholm, Sweden.*
 
-This tool is a plugin to the [XrmToolbox](http://www.xrmtoolbox.com/) by [Tanguy Touzard](https://github.com/MscrmTools).
 
 [[Background]] | [[Project Description|Project-Description]] | [[Information]] | [[Credits]]
 
