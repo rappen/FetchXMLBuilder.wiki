@@ -1,0 +1,1 @@
+This tool was "inspired by" the [Sitemap](http://download-codeplex.sec.s-msft.com/Download?ProjectName=xrmtoolbox&DownloadId=776491) Editor and a few other tools written by Tanguy and inherits the [`PluginBase`](http://xrmtoolbox.codeplex.com/SourceControl/latest#XrmToolBox/XrmToolBox/PluginBase.cs) class by [Daryl LaBar](http://www.codeplex.com/site/users/view/hulk2484).
