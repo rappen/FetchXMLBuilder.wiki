@@ -6,7 +6,7 @@ _**A tool to create and run advanced FetchXML queries**_
 
 This tool is a plugin to the [XrmToolbox](http://www.xrmtoolbox.com/) by [Tanguy Touzard](https://github.com/MscrmTools).
 
-[[Background]] | [[Project Description|ProjDescr]] | [[Information|Info]] | [[Credits]]
+[[Background]] | [[Project Description|Project-Description]] | [[Information]] | [[Credits]]
 
 [[Screenshots]]
 
