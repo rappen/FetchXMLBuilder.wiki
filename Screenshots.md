@@ -9,3 +9,6 @@
 
 ### Opportunity query
 ![FXB query](images/main2.png)
+
+### Edit FetchXML
+![FXB edit window](images/edit1.png)
