@@ -1,6 +1,7 @@
 # FetchXML Builder for XrmToolbox
 
 _**A tool to create and run advanced FetchXML queries**_
+
 *Written by Jonas Rapp at Cinteros AB, Stockholm, Sweden.*
 
 
