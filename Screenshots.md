@@ -3,3 +3,9 @@
 
 ### Options
 ![FXB options](images/options1.png)
+
+### Open view
+![FXB open view](images/openview1.png)
+
+### Opportunity query
+![FXB query](images/main2.png)
