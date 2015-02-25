@@ -1,3 +1,4 @@
+![FXB](images/FXB-659.png)
 # FetchXML Builder for XrmToolBox
 
 _**A tool to create and run advanced FetchXML queries**_
