@@ -1,1 +1,2 @@
-[fxb.xrmtoolbox.com](http://fxb.xrmtoolbox.com) | [www.xrmtoolbox.com](http://www.xrmtoolbox.com) | [twitter](http://twitter.com/rappen) | [blog](http://jonasrapp.cinteros.se)
+[fxb.xrmtoolbox.com](http://fxb.xrmtoolbox.com) | [www.xrmtoolbox.com](http://www.xrmtoolbox.com) | [twitter](http://twitter.com/rappen) | [blog](http://jonasrapp.cinteros.se) |
+[disqus](http://fxb.disqus.com)
