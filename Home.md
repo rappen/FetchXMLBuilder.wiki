@@ -7,11 +7,14 @@ _**A tool to create and run advanced FetchXML queries**_
 
 
 
-[[Background]] |
+**[[Background]] |
 [[Project Description|Project-Description]] |
 [[Screenshots]] |
 [[Credits]] |
-[[Donate|https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=jonas@rappen.net&lc=EN&item_name=FetchXML+Builder+Fan+Club&currency_code=EUR&bn=PP-DonationsBF]]
+[[Donate|https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=jonas@rappen.net&lc=EN&item_name=FetchXML+Builder+Fan+Club&currency_code=EUR&bn=PP-DonationsBF]]**
 
-**Feedback is much appreciated, post issues and suggestions under [Issues](http://github.com/cinteros/Cinteros.XrmToolbox.FetchXMLBuilder/issues)**
+**Support, discussions, praise or blame etc provided at [http://fxb.disqus.com](http://fxb.disqus.com).**
+
+**Feedback is much appreciated, post issues and suggestions under [Issues](http://github.com/cinteros/Cinteros.XrmToolbox.FetchXMLBuilder/issues).**
+
 
