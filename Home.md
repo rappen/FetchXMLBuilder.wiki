@@ -1,9 +1,9 @@
-![FXB](wiki/images/FXB-659.png)
+![FXB](wiki/images/FXB-inno-logo-400.png)
 # FetchXML Builder for XrmToolBox
 
 _**A tool to create and run advanced FetchXML queries**_
 
-*Written by Jonas Rapp at Cinteros AB, Stockholm, Sweden.*
+*Written by Jonas Rapp at Innofactor AB, Stockholm, Sweden.*
 
 
 
