@@ -17,7 +17,7 @@ https://github.com/rappen/FetchXMLBuilder/releases/
 ![image](https://user-images.githubusercontent.com/2572253/82749305-89c9ed00-9da8-11ea-9940-3a115126f05b.png)
 
 7. Click OK.
-8. Copy the file `Rappen.XTB.FXB.dll`.
+8. Copy downloaded file `Rappen.XTB.FXB.dll`.
 9. Open the **XrmToolBox** installation folder.
 10. Create a sub-folder called `Plugins`.
 11. Open sub-folder `Plugins`.
