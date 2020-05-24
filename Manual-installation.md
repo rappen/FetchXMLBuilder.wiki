@@ -29,3 +29,7 @@ https://github.com/rappen/FetchXMLBuilder/releases/
 ![image](https://user-images.githubusercontent.com/2572253/82749569-5720f400-9daa-11ea-9370-cbb7913f47b6.png)
 
 13. Run **XrmToolBox**.
+14. Latest version of **FetchXML Builder** should now be installed.
+
+![image](https://user-images.githubusercontent.com/2572253/82749613-9ea78000-9daa-11ea-9af3-3633b9bdbd86.png)
+
